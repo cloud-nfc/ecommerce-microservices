@@ -1,0 +1,25 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Allow example environment configuration
+!.env.example
+
+# Maven build output
+**/target/
+
+# Compiled Java classes
+**/bin/
+
+# Eclipse temporary files
+**/.metadata/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# MySQL data directories and runtime files
+**/mysql/

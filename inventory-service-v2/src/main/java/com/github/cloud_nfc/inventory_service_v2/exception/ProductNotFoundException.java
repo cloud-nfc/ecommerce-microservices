@@ -1,0 +1,25 @@
+package com.github.cloud_nfc.inventory_service_v2.exception;
+
+import java.util.List;
+
+import com.github.cloud_nfc.inventory_service_v2.dto.ItemStatus;
+
+public class ProductNotFoundException extends RuntimeException {
+	
+	private List<ItemStatus> products;
+
+	public ProductNotFoundException(List<ItemStatus> products) {
+		super("Product not found for one or more items");
+		this.products = products;
+	}
+
+	public List<ItemStatus> getProducts() {
+		return products;
+	}
+
+	public void setProducts(List<ItemStatus> products) {
+		this.products = products;
+	}
+
+
+}

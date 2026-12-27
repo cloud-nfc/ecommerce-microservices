@@ -1,0 +1,13 @@
+version: "4"
+services:
+    mysql:
+        image: mysql:8.3.0
+        container_name: payment_service_mysql
+        environment:
+            MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+        ports:
+            - "3326:3306"
+        volumes:
+         - ./mysql:/var/lib/mysql
+         # adds init.sql to the container's entry point so that the database is created once the container starts
+         - ./docker/mysql/init.sql:/docker-entrypoint-initdb.d/init.sql

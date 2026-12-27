@@ -1,0 +1,1 @@
+package com.github.cloud_nfc.inventory_service_v2.config;

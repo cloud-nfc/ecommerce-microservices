@@ -1,0 +1,3 @@
+db.getUser("root")
+use admin
+show dbs
